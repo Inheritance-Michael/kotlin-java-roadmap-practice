@@ -2,36 +2,20 @@ package exception
 
 class Repository: BankAction {
     val account = Account()
-
-    override fun withdraw(
-        pin: String,
-        bankName: String,
-        amount: Double,
-        isLocked: Boolean
-    ): String {
-       try {
-
-       }catch (e: Exception) {
-
-       }
-        TODO("Provide the return value")
-    }
-
-    override fun deposit(
-        pin: String,
-        bankName: String,
-        amount: Double,
-        accountNumber: String
-    ): String {
+    override fun withdraw(): String {
         TODO("Not yet implemented")
     }
 
-    override fun changePin(
-        pin: String,
-        bankName: String,
-        isLocked: Boolean,
-        name: String
-    ): String {
+    override fun deposit(): String {
         TODO("Not yet implemented")
     }
+
+    override fun changePin(): String {
+        TODO("Not yet implemented")
+    }
+
+    override fun checkBalance(): String {
+        TODO("Not yet implemented")
+    }
+
 }

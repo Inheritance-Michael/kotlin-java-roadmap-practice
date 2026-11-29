@@ -23,7 +23,7 @@ fun main() {
             throw NumberFormatException( if (input == 0) "" else "Negative Number are not allowed: $input")
         }
         when (input) {
-            1 -> withdraw()
+            1 -> accountRepo.withdraw()
             2 -> deposit()
             3  -> changePin()
         }
