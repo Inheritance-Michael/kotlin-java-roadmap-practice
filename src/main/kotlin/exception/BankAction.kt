@@ -1,8 +1,8 @@
 package exception
 
 interface BankAction {
-    fun withdraw(): String
-    fun deposit(): String
-    fun changePin(): String
-    fun  checkBalance(): String
+    fun withdraw()
+    fun deposit()
+    fun changePin()
+    fun  checkBalance()
 }

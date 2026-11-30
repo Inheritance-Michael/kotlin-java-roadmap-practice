@@ -15,7 +15,7 @@ fun main() {
     println("welcome to access bank $owerName \n how can we help you: \n")
     print("Enter 1 to withdraw \n" +
             "Enter 2 to deposit \n" +
-            "Enter 3 to change your pin"
+            "Enter 3 to change your pin \n"
     )
     val input = readlnOrNull()?.toIntOrNull() ?: 0
     try {
@@ -24,23 +24,12 @@ fun main() {
         }
         when (input) {
             1 -> accountRepo.withdraw()
-            2 -> deposit()
-            3  -> changePin()
+            2 -> accountRepo.deposit()
+            3  -> accountRepo.changePin()
+            4 -> accountRepo.checkBalance()
         }
     }catch (e: Exception) {
 
     }
 
-}
-
-fun changePin() {
-    TODO("Not yet implemented")
-}
-
-fun deposit() {
-    TODO("Not yet implemented")
-}
-
-fun withdraw() {
-    TODO("Not yet implemented")
 }
